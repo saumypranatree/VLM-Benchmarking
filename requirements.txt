@@ -1,0 +1,6 @@
+jupyterlab==4.7.0
+ipykernel==7.4.0
+requests==2.34.2
+pillow==12.3.0
+pandas==3.1.2
+reportlab==4.4.4

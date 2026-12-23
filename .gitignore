@@ -1,0 +1,14 @@
+*.bin
+# local environments, caches, private app data
+.venv/
+__pycache__/
+.ipynb_checkpoints/
+label-studio-data/
+mydata/
+.env
+# duplicate of the rotated/ folder, 97 MB
+*.zip
+# private images, results, notebook with image outputs
+images_benchmarking/
+results/
+qwen38_benchmark.ipynb

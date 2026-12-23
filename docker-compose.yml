@@ -1,0 +1,10 @@
+services:
+  notebook:
+    build: .
+    image: vlm-bench:latest
+    # Share the host network, so 127.0.0.1:11434 inside the container is the host's Ollama.
+    network_mode: host
+    # Files written by the notebook belong to you, not root.
+    user: "${UID_NUM:-2002}:${GID_NUM:-2001}"
+    volumes:
+      - ./:/work
